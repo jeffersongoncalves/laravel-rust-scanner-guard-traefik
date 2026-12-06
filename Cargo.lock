@@ -2082,8 +2082,8 @@ dependencies = [
 
 [[package]]
 name = "laravel-rust-scanner-guard"
-version = "0.1.1"
-source = "git+https://github.com/jeffersongoncalves/laravel-rust-scanner-guard#c5fd7c6d218eab276e6d4e15e99cf6911d0b56d4"
+version = "0.1.2"
+source = "git+https://github.com/jeffersongoncalves/laravel-rust-scanner-guard#8dd024a50c796396c663f6a4478f6b51fcbd378e"
 dependencies = [
  "laravel-rust",
  "laravel-rust-ip-reputation",

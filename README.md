@@ -2,6 +2,10 @@
 
 # Laravel Rust Scanner Guard Traefik
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-scanner-guard-traefik?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-scanner-guard-traefik/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-scanner-guard-traefik/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-scanner-guard-traefik/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-scanner-guard-traefik?style=flat-square)](LICENSE.md)
+
 Traefik integration for [laravel-rust-scanner-guard](https://github.com/jeffersongoncalves/laravel-rust-scanner-guard). Hands your bans and `ip_blocklist` to Traefik as a deny-IP middleware, so Traefik rejects banned scanners before they reach any app behind it. One app's bans can protect every router that uses the middleware.
 
 Traefik has no built-in IP *deny* middleware (only `ipAllowList`), so this uses the [denyip](https://plugins.traefik.io/plugins/62947363ffc0cd18356a97d1/deny-ip-plugin) plugin. The list reaches Traefik as a file (recommended) or through an HTTP endpoint that Traefik polls.

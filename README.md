@@ -22,8 +22,8 @@ Rust port of [jeffersongoncalves/laravel-scanner-guard-traefik](https://github.c
 
 ```toml
 [dependencies]
-laravel-rust-scanner-guard = { git = "https://github.com/jeffersongoncalves/laravel-rust-scanner-guard" }
-laravel-rust-scanner-guard-traefik = { git = "https://github.com/jeffersongoncalves/laravel-rust-scanner-guard-traefik" }
+laravel-rust-scanner-guard = "0.2"
+laravel-rust-scanner-guard-traefik = "0.2"
 ```
 
 ```rust

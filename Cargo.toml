@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-scanner-guard-traefik"
+name = "jeffersongoncalves-laravel-rust-scanner-guard-traefik"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -8,12 +8,15 @@ license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-scanner-guard-traefik"
 keywords = ["laravel", "traefik", "security", "firewall", "denylist"]
 
+[lib]
+name = "laravel_rust_scanner_guard_traefik"
+
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }
-laravel-rust-scanner-guard = { version = "0.2", git = "https://github.com/jeffersongoncalves/laravel-rust-scanner-guard" }
+jeffersongoncalves-laravel-rust-scanner-guard = { version = "0.2", git = "https://github.com/jeffersongoncalves/laravel-rust-scanner-guard" }
 serde_json = "1"
 
 [dev-dependencies]
 laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
-laravel-rust-visitor-fingerprint = { version = "0.2", git = "https://github.com/jeffersongoncalves/laravel-rust-visitor-fingerprint" }
+jeffersongoncalves-laravel-rust-visitor-fingerprint = { version = "0.2", git = "https://github.com/jeffersongoncalves/laravel-rust-visitor-fingerprint" }
 tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
